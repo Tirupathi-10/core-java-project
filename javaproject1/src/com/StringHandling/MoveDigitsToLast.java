@@ -33,8 +33,6 @@ public class MoveDigitsToLast {
 		String str2=moveLast(str);
 		System.out.println(str2);
 		
-		
-
 	}
 
 }
