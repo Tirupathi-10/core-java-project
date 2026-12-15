@@ -1,10 +1,13 @@
 package com.StringHandling;
 
+import java.util.Scanner;
+
 public class OccuranceofChar {
 
 	public static void main(String[] args) {
-		String str = "aabbccc";
-
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the String: ");
+		String str = sc.next();
 		for (int i = 0; i < str.length(); i++) {
 			char ch = str.charAt(i);
 			if (str.indexOf(ch) != i) {
